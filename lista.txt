@@ -368,7 +368,6 @@ cobertor elétrico
 cobra
 Coca Cola
 cocô de pássaro
-cocô de pássaro,
 Coentro
 Cogumelo
 Cola
@@ -502,7 +501,7 @@ drama
 Drama coreano
 Drama japonês
 drama local
- dromedário
+dromedário
 Duende
 Durian
 durião
@@ -764,7 +763,7 @@ Irmãs
 isopor
 jaca
 Jade
-janela de tela
+janela da tela
 Japão
 Japonês
 jardim
@@ -1094,6 +1093,7 @@ Parque de diversões
 Parque infantil
 partidas
 Passaporte
+passarinho
 passeio
 Passe o cartão
 pasta de dentes
@@ -1309,6 +1309,7 @@ Satélite
 saudação
 Saudade
 seca
+segredo
 segunda geração rica
 Segurança
 Seleção
