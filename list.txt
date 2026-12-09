@@ -1,3 +1,4 @@
+AOT
 Apple
 Autumn
 Avengers
@@ -5,6 +6,7 @@ Azaleas
 ballet
 Batman
 Bed
+Beethoven
 Belle
 Bike
 Brad Pitt
@@ -16,20 +18,26 @@ Cheez
 Child
 Coach
 coffee
+Crow
+Dinosaur
 Egg
 eggplant
 engagement
+Fire
 Fork
 Frying pan
 Gemini
 Gifted
+grandma
 gummy worm
 Hotdogs
 iguana
 Jelly
+Joker
 kitty cat
 Lychee
 mitski
+Mouse
 Mystery
 New years
 pizza
@@ -37,14 +45,19 @@ puppy dog
 Shake
 sheep
 Sky
+Snapchat
+Soil
 Spike
 Sprite
 Stitch
 Strawberry
+sweater
 tea cup
 The Office
 thumb
 Tiger
+Truck
 typewriter
 vodka
+Watermelon
 YouTube
