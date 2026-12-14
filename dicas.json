@@ -1,0 +1,1400 @@
+[
+  {
+    "id": 2,
+    "palavra": "carro",
+    "dicas": [
+      {
+        "dica": "transporte",
+        "valor": "transporte"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "palavra": "Faca de cozinha",
+    "dicas": [
+      {
+        "dica": "lobisomem",
+        "valor": "faca"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "palavra": "Bolinhos cozidos no vapor",
+    "dicas": [
+      {
+        "dica": "pipa",
+        "valor": "linha"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "palavra": "cheiro corporal",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "palavra": "Cogumelo",
+    "dicas": [
+      {
+        "dica": "terreiro",
+        "valor": "ogum"
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "palavra": "suco de laranja",
+    "dicas": [
+      {
+        "dica": "violência",
+        "valor": "soco"
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "palavra": "Enfermeira",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "palavra": "pele de carneiro",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "palavra": "jogos de tabuleiro",
+    "dicas": [
+      {
+        "dica": "rainha",
+        "valor": "xadrez"
+      },
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 106,
+    "palavra": "Mosquiteiro",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 135,
+    "palavra": "Pé de galinha",
+    "dicas": [
+      {
+        "dica": "pipa",
+        "valor": "linha"
+      }
+    ]
+  },
+  {
+    "id": 146,
+    "palavra": "monitor",
+    "dicas": [
+      {
+        "dica": "rotina",
+        "valor": "rotina"
+      }
+    ]
+  },
+  {
+    "id": 166,
+    "palavra": "curandeira",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 174,
+    "palavra": "Primavera quente",
+    "dicas": [
+      {
+        "dica": "super homem",
+        "valor": "quente"
+      },
+      {
+        "dica": "barbie",
+        "valor": "ken"
+      }
+    ]
+  },
+  {
+    "id": 183,
+    "palavra": "Shaobing",
+    "dicas": [
+      {
+        "dica": "caxumba",
+        "valor": "ing"
+      }
+    ]
+  },
+  {
+    "id": 190,
+    "palavra": "Rolo pequeno",
+    "dicas": [
+      {
+        "dica": "barbie",
+        "valor": "ken"
+      }
+    ]
+  },
+  {
+    "id": 205,
+    "palavra": "cascavel",
+    "dicas": [
+      {
+        "dica": "sogra",
+        "valor": "cobra"
+      }
+    ]
+  },
+  {
+    "id": 206,
+    "palavra": "Bolo De Manga",
+    "dicas": [
+      {
+        "dica": "zé",
+        "valor": "zé da manga"
+      },
+      {
+        "dica": "josé",
+        "valor": "zé da manga"
+      }
+    ]
+  },
+  {
+    "id": 207,
+    "palavra": "Eloquente",
+    "dicas": [
+      {
+        "dica": "super homem",
+        "valor": "quente"
+      },
+      {
+        "dica": "barbie",
+        "valor": "ken"
+      }
+    ]
+  },
+  {
+    "id": 220,
+    "palavra": "Dinheiro",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 240,
+    "palavra": "Corpo de bombeiros",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 263,
+    "palavra": "globo ocular",
+    "dicas": [
+      {
+        "dica": "hawaii",
+        "valor": "ula"
+      }
+    ]
+  },
+  {
+    "id": 281,
+    "palavra": "banheira",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 282,
+    "palavra": "cachorro solteiro",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 291,
+    "palavra": "Dinastia Ming",
+    "dicas": [
+      {
+        "dica": "caxumba",
+        "valor": "ing"
+      }
+    ]
+  },
+  {
+    "id": 295,
+    "palavra": "Bolinho",
+    "dicas": [
+      {
+        "dica": "pipa",
+        "valor": "linha"
+      }
+    ]
+  },
+  {
+    "id": 303,
+    "palavra": "Fronha de travesseiro",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 319,
+    "palavra": "amarelinha",
+    "dicas": [
+      {
+        "dica": "pipa",
+        "valor": "linha"
+      }
+    ]
+  },
+  {
+    "id": 324,
+    "palavra": "Travesseiro",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 334,
+    "palavra": "Ir à aula",
+    "dicas": [
+      {
+        "dica": "hawaii",
+        "valor": "ula"
+      }
+    ]
+  },
+  {
+    "id": 343,
+    "palavra": "suco de melancia",
+    "dicas": [
+      {
+        "dica": "violência",
+        "valor": "soco"
+      }
+    ]
+  },
+  {
+    "id": 358,
+    "palavra": "senhora",
+    "dicas": [
+      {
+        "dica": "anel",
+        "valor": "senhor dos anéis"
+      },
+      {
+        "dica": "gatarela",
+        "valor": "senhora"
+      }
+    ]
+  },
+  {
+    "id": 363,
+    "palavra": "Carro de boi",
+    "dicas": [
+      {
+        "dica": "transporte",
+        "valor": "transporte"
+      }
+    ]
+  },
+  {
+    "id": 368,
+    "palavra": "Suco de goiaba",
+    "dicas": [
+      {
+        "dica": "violência",
+        "valor": "soco"
+      }
+    ]
+  },
+  {
+    "id": 385,
+    "palavra": "Suco de amoreira",
+    "dicas": [
+      {
+        "dica": "violência",
+        "valor": "soco"
+      },
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 391,
+    "palavra": "cachorro-quente",
+    "dicas": [
+      {
+        "dica": "super homem",
+        "valor": "quente"
+      },
+      {
+        "dica": "barbie",
+        "valor": "ken"
+      }
+    ]
+  },
+  {
+    "id": 421,
+    "palavra": "Dinastia Yuan",
+    "dicas": [
+      {
+        "dica": "dinheiro",
+        "valor": "yuan"
+      }
+    ]
+  },
+  {
+    "id": 429,
+    "palavra": "água do banheiro",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 441,
+    "palavra": "sopa de galinha",
+    "dicas": [
+      {
+        "dica": "pipa",
+        "valor": "linha"
+      }
+    ]
+  },
+  {
+    "id": 480,
+    "palavra": "Rolinho primavera",
+    "dicas": [
+      {
+        "dica": "pipa",
+        "valor": "linha"
+      }
+    ]
+  },
+  {
+    "id": 486,
+    "palavra": "Manga",
+    "dicas": [
+      {
+        "dica": "zé",
+        "valor": "zé da manga"
+      },
+      {
+        "dica": "josé",
+        "valor": "zé da manga"
+      }
+    ]
+  },
+  {
+    "id": 507,
+    "palavra": "esteira de palha",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 512,
+    "palavra": "Bonito",
+    "dicas": [
+      {
+        "dica": "globo",
+        "valor": "boninho ou boni"
+      }
+    ]
+  },
+  {
+    "id": 514,
+    "palavra": "água quente",
+    "dicas": [
+      {
+        "dica": "super homem",
+        "valor": "quente"
+      },
+      {
+        "dica": "barbie",
+        "valor": "ken"
+      }
+    ]
+  },
+  {
+    "id": 527,
+    "palavra": "tela do celular",
+    "dicas": [
+      {
+        "dica": "hawaii",
+        "valor": "ula"
+      }
+    ]
+  },
+  {
+    "id": 529,
+    "palavra": "Beringela",
+    "dicas": [
+      {
+        "dica": "caxumba",
+        "valor": "ing"
+      }
+    ]
+  },
+  {
+    "id": 539,
+    "palavra": "Relógios de quartzo",
+    "dicas": [
+      {
+        "dica": "giovane",
+        "valor": "gio"
+      }
+    ]
+  },
+  {
+    "id": 553,
+    "palavra": "suspensórios de pulso",
+    "dicas": [
+      {
+        "dica": "saúde",
+        "valor": "sus"
+      }
+    ]
+  },
+  {
+    "id": 583,
+    "palavra": "física",
+    "dicas": [
+      {
+        "dica": "matéria",
+        "valor": "matéria"
+      }
+    ]
+  },
+  {
+    "id": 592,
+    "palavra": "água da torneira",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 593,
+    "palavra": "ônibus de turismo",
+    "dicas": [
+      {
+        "dica": "transporte",
+        "valor": "transporte"
+      }
+    ]
+  },
+  {
+    "id": 594,
+    "palavra": "Jesus",
+    "dicas": [
+      {
+        "dica": "saúde",
+        "valor": "sus"
+      }
+    ]
+  },
+  {
+    "id": 600,
+    "palavra": "Pulseira",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 606,
+    "palavra": "relogio digital",
+    "dicas": [
+      {
+        "dica": "giovane",
+        "valor": "gio"
+      }
+    ]
+  },
+  {
+    "id": 625,
+    "palavra": "beira-mar",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 627,
+    "palavra": "guerreiro",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      },
+      {
+        "dica": "giovane",
+        "valor": "guerreiro"
+      }
+    ]
+  },
+  {
+    "id": 666,
+    "palavra": "bolinhos de camarão",
+    "dicas": [
+      {
+        "dica": "pipa",
+        "valor": "linha"
+      }
+    ]
+  },
+  {
+    "id": 685,
+    "palavra": "Dia da Mentira",
+    "dicas": [
+      {
+        "dica": "dia",
+        "valor": "dia especial"
+      }
+    ]
+  },
+  {
+    "id": 687,
+    "palavra": "O céu está desmoronando",
+    "dicas": [
+      {
+        "dica": "gato",
+        "valor": "ronronando"
+      }
+    ]
+  },
+  {
+    "id": 705,
+    "palavra": "Joelheiras",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 709,
+    "palavra": "lula",
+    "dicas": [
+      {
+        "dica": "hawaii",
+        "valor": "ula"
+      }
+    ]
+  },
+  {
+    "id": 710,
+    "palavra": "chave inglesa",
+    "dicas": [
+      {
+        "dica": "caxumba",
+        "valor": "ing"
+      }
+    ]
+  },
+  {
+    "id": 729,
+    "palavra": "Mingau branco",
+    "dicas": [
+      {
+        "dica": "caxumba",
+        "valor": "ing"
+      }
+    ]
+  },
+  {
+    "id": 747,
+    "palavra": "Dinastia Qing",
+    "dicas": [
+      {
+        "dica": "cama",
+        "valor": "king"
+      },
+      {
+        "dica": "caxumba",
+        "valor": "ing"
+      }
+    ]
+  },
+  {
+    "id": 761,
+    "palavra": "esgueirando-se",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 767,
+    "palavra": "Panela quente",
+    "dicas": [
+      {
+        "dica": "super homem",
+        "valor": "quente"
+      },
+      {
+        "dica": "barbie",
+        "valor": "ken"
+      }
+    ]
+  },
+  {
+    "id": 779,
+    "palavra": "Relógio",
+    "dicas": [
+      {
+        "dica": "giovane",
+        "valor": "gio"
+      }
+    ]
+  },
+  {
+    "id": 789,
+    "palavra": "cara bonito",
+    "dicas": [
+      {
+        "dica": "globo",
+        "valor": "boninho ou boni"
+      }
+    ]
+  },
+  {
+    "id": 803,
+    "palavra": "Popularidade",
+    "dicas": [
+      {
+        "dica": "hawaii",
+        "valor": "ula"
+      }
+    ]
+  },
+  {
+    "id": 813,
+    "palavra": "ponto de ônibus",
+    "dicas": [
+      {
+        "dica": "transporte",
+        "valor": "transporte"
+      }
+    ]
+  },
+  {
+    "id": 827,
+    "palavra": "Carneiro",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 847,
+    "palavra": "fritadeira de ar",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 883,
+    "palavra": "cargueiro",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 884,
+    "palavra": "Cebolinha Chinesa",
+    "dicas": [
+      {
+        "dica": "pipa",
+        "valor": "linha"
+      }
+    ]
+  },
+  {
+    "id": 888,
+    "palavra": "Bolinho de Arroz Real",
+    "dicas": [
+      {
+        "dica": "pipa",
+        "valor": "linha"
+      }
+    ]
+  },
+  {
+    "id": 945,
+    "palavra": "Filme de suspense",
+    "dicas": [
+      {
+        "dica": "saúde",
+        "valor": "sus"
+      }
+    ]
+  },
+  {
+    "id": 946,
+    "palavra": "suco de tomate",
+    "dicas": [
+      {
+        "dica": "violência",
+        "valor": "soco"
+      }
+    ]
+  },
+  {
+    "id": 982,
+    "palavra": "Geladeira",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 986,
+    "palavra": "Notre Dame de Paris",
+    "dicas": [
+      {
+        "dica": "hotel",
+        "valor": "hilton"
+      }
+    ]
+  },
+  {
+    "id": 1017,
+    "palavra": "Hibisco",
+    "dicas": [
+      {
+        "dica": "hotel",
+        "valor": "ibis"
+      }
+    ]
+  },
+  {
+    "id": 1022,
+    "palavra": "cadeira dobrável",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 1027,
+    "palavra": "Patins em linha",
+    "dicas": [
+      {
+        "dica": "pipa",
+        "valor": "linha"
+      }
+    ]
+  },
+  {
+    "id": 1035,
+    "palavra": "bolinho",
+    "dicas": [
+      {
+        "dica": "pipa",
+        "valor": "linha"
+      }
+    ]
+  },
+  {
+    "id": 1065,
+    "palavra": "Física",
+    "dicas": [
+      {
+        "dica": "matéria",
+        "valor": "matéria"
+      }
+    ]
+  },
+  {
+    "id": 1068,
+    "palavra": "celular",
+    "dicas": [
+      {
+        "dica": "hawaii",
+        "valor": "ula"
+      }
+    ]
+  },
+  {
+    "id": 1076,
+    "palavra": "Lixeira de reciclagem",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 1082,
+    "palavra": "Tornozeleira",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 1101,
+    "palavra": "carro elétrico",
+    "dicas": [
+      {
+        "dica": "transporte",
+        "valor": "transporte"
+      }
+    ]
+  },
+  {
+    "id": 1110,
+    "palavra": "clube de dança quente",
+    "dicas": [
+      {
+        "dica": "super homem",
+        "valor": "quente"
+      },
+      {
+        "dica": "barbie",
+        "valor": "ken"
+      }
+    ]
+  },
+  {
+    "id": 1119,
+    "palavra": "casamenteiro",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 1121,
+    "palavra": "açúcar granulado",
+    "dicas": [
+      {
+        "dica": "hawaii",
+        "valor": "ula"
+      }
+    ]
+  },
+  {
+    "id": 1127,
+    "palavra": "peking",
+    "dicas": [
+      {
+        "dica": "caxumba",
+        "valor": "ing"
+      }
+    ]
+  },
+  {
+    "id": 1141,
+    "palavra": "ônibus",
+    "dicas": [
+      {
+        "dica": "transporte",
+        "valor": "transporte"
+      }
+    ]
+  },
+  {
+    "id": 1157,
+    "palavra": "Penteadeira",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 1160,
+    "palavra": "Estrangeiro",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 1172,
+    "palavra": "Manga curta",
+    "dicas": [
+      {
+        "dica": "zé",
+        "valor": "zé da manga"
+      },
+      {
+        "dica": "josé",
+        "valor": "zé da manga"
+      }
+    ]
+  },
+  {
+    "id": 1185,
+    "palavra": "jogo de tabuleiro",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 1186,
+    "palavra": "Sushi",
+    "dicas": [
+      {
+        "dica": "saúde",
+        "valor": "sus"
+      }
+    ]
+  },
+  {
+    "id": 1187,
+    "palavra": "Avião",
+    "dicas": [
+      {
+        "dica": "transporte",
+        "valor": "transporte"
+      }
+    ]
+  },
+  {
+    "id": 1201,
+    "palavra": "Inglês",
+    "dicas": [
+      {
+        "dica": "caxumba",
+        "valor": "ing"
+      }
+    ]
+  },
+  {
+    "id": 1210,
+    "palavra": "flores de cerejeira",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 1224,
+    "palavra": "libélula",
+    "dicas": [
+      {
+        "dica": "hawaii",
+        "valor": "ula"
+      }
+    ]
+  },
+  {
+    "id": 1246,
+    "palavra": "Cadeira",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 1277,
+    "palavra": "bonito",
+    "dicas": [
+      {
+        "dica": "globo",
+        "valor": "boninho ou boni"
+      }
+    ]
+  },
+  {
+    "id": 1290,
+    "palavra": "relógio",
+    "dicas": [
+      {
+        "dica": "giovane",
+        "valor": "gio"
+      }
+    ]
+  },
+  {
+    "id": 1318,
+    "palavra": "gás lacrimogêneo",
+    "dicas": [
+      {
+        "dica": "einstein",
+        "valor": "gênio"
+      }
+    ]
+  },
+  {
+    "id": 1361,
+    "palavra": "ônibus escolar",
+    "dicas": [
+      {
+        "dica": "transporte",
+        "valor": "transporte"
+      }
+    ]
+  },
+  {
+    "id": 1373,
+    "palavra": "Pular corda",
+    "dicas": [
+      {
+        "dica": "hawaii",
+        "valor": "ula"
+      }
+    ]
+  },
+  {
+    "id": 1376,
+    "palavra": "Bolinhos de ovo",
+    "dicas": [
+      {
+        "dica": "pipa",
+        "valor": "linha"
+      }
+    ]
+  },
+  {
+    "id": 1404,
+    "palavra": "Esqueiro",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 1408,
+    "palavra": "Pele de bolinho",
+    "dicas": [
+      {
+        "dica": "pipa",
+        "valor": "linha"
+      }
+    ]
+  },
+  {
+    "id": 1409,
+    "palavra": "Manga seca",
+    "dicas": [
+      {
+        "dica": "zé",
+        "valor": "zé da manga"
+      },
+      {
+        "dica": "josé",
+        "valor": "zé da manga"
+      }
+    ]
+  },
+  {
+    "id": 1437,
+    "palavra": "Paris",
+    "dicas": [
+      {
+        "dica": "hotel",
+        "valor": "hilton"
+      }
+    ]
+  },
+  {
+    "id": 1451,
+    "palavra": "Ovo de primavera quente",
+    "dicas": [
+      {
+        "dica": "super homem",
+        "valor": "quente"
+      },
+      {
+        "dica": "barbie",
+        "valor": "ken"
+      }
+    ]
+  },
+  {
+    "id": 1460,
+    "palavra": "Carro esportivo",
+    "dicas": [
+      {
+        "dica": "transporte",
+        "valor": "transporte"
+      }
+    ]
+  },
+  {
+    "id": 1467,
+    "palavra": "Gênio",
+    "dicas": [
+      {
+        "dica": "einstein",
+        "valor": "gênio"
+      }
+    ]
+  },
+  {
+    "id": 1484,
+    "palavra": "Peking",
+    "dicas": [
+      {
+        "dica": "caxumba",
+        "valor": "ing"
+      }
+    ]
+  },
+  {
+    "id": 1489,
+    "palavra": "copo térmico",
+    "dicas": [
+      {
+        "dica": "leão",
+        "valor": "mico"
+      }
+    ]
+  },
+  {
+    "id": 1490,
+    "palavra": "cravos",
+    "dicas": [
+      {
+        "dica": "jó",
+        "valor": "escravo"
+      }
+    ]
+  },
+  {
+    "id": 1493,
+    "palavra": "minhoca",
+    "dicas": [
+      {
+        "dica": "índio",
+        "valor": "oca"
+      }
+    ]
+  },
+  {
+    "id": 1494,
+    "palavra": "Chimpanzés",
+    "dicas": [
+      {
+        "dica": "macacao",
+        "valor": "chimpanzé"
+      }
+    ]
+  },
+  {
+    "id": 1501,
+    "palavra": "dinastia Tang",
+    "dicas": [
+      {
+        "dica": "suco",
+        "valor": "tang"
+      }
+    ]
+  },
+  {
+    "id": 1504,
+    "palavra": "suco de maçã",
+    "dicas": [
+      {
+        "dica": "violência",
+        "valor": "soco"
+      }
+    ]
+  },
+  {
+    "id": 1509,
+    "palavra": "Micro-ondas",
+    "dicas": [
+      {
+        "dica": "óculos",
+        "valor": "o-o"
+      }
+    ]
+  },
+  {
+    "id": 1511,
+    "palavra": "garrafa de água quente",
+    "dicas": [
+      {
+        "dica": "super homem",
+        "valor": "quente"
+      },
+      {
+        "dica": "barbie",
+        "valor": "ken"
+      }
+    ]
+  },
+  {
+    "id": 1513,
+    "palavra": "alpaca",
+    "dicas": [
+      {
+        "dica": "ovelha",
+        "valor": "ovelha"
+      }
+    ]
+  },
+  {
+    "id": 1519,
+    "palavra": "Engenheiro",
+    "dicas": [
+      {
+        "dica": "eira/beira",
+        "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 1542,
+    "palavra": "Relógio mecânico",
+    "dicas": [
+      {
+        "dica": "giovane",
+        "valor": "gio"
+      }
+    ]
+  },
+  {
+    "id": 1546,
+    "palavra": "Atum",
+    "dicas": [
+      {
+        "dica": "cair do céu",
+        "valor": "cair do céu"
+      }
+    ]
+  },
+  {
+    "id": 1547,
+    "palavra": "Guloseimas",
+    "dicas": [
+      {
+        "dica": "bombom",
+        "valor": "bombom"
+      }
+    ]
+  },
+  {
+    "id": 1750,
+    "palavra": "Matemática",
+    "dicas": [
+      {
+        "dica": "matéria",
+        "valor": "matéria"
+      }
+    ]
+  },
+  {
+    "id": 1775,
+    "palavra": "Egito",
+    "dicas": [
+      {
+        "dica": "mistura",
+        "valor": "brasil com egito"
+      }
+    ]
+  },
+  {
+    "id": 1785,
+    "palavra": "Relógio inteligente",
+    "dicas": [
+      {
+        "dica": "giovane",
+        "valor": "gio"
+      }
+    ]
+  }
+]
