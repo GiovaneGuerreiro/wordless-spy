@@ -1,3 +1,5 @@
+/* Esse schema é no PostgreSQL */
+
 CREATE TABLE weplay.wordless_spy (
 	id_word INTEGER NOT NULL GENERATED ALWAYS AS IDENTITY,
 	word TEXT NOT NULL,
