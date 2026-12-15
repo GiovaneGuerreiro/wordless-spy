@@ -41,7 +41,7 @@ BEGIN
 	ELSEIF p_cliche = 'cantora' THEN
 		RETURN UNACCENT(p_word) ILIKE ANY(ARRAY['%cia%','%sia%','%ivet%','%leite%','%monta%']);
 	ELSEIF p_cliche = 'nota musical' THEN
-		RETURN UNACCENT(p_word) ILIKE ANY(ARRAY['%do%','%re%','%me%','%fa%','%sol%','%la%','%si%']);
+		RETURN UNACCENT(p_word) ILIKE ANY(ARRAY['%do%','%re%','%mi%','%fa%','%sol%','%la%','%si%']);
 	END IF;
 END;
 $function$;
