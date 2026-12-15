@@ -98,6 +98,16 @@
     ]
   },
   {
+    "id": 51,
+    "palavra": "Cabeça de pato Dongshan",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "pato"
+      }
+    ]
+  },
+  {
     "id": 57,
     "palavra": "Noodles fritos",
     "dicas": [
@@ -146,6 +156,10 @@
       {
         "dica": "eira/beira",
         "valor": "eira"
+      },
+      {
+        "dica": "animal",
+        "valor": "carneiro"
       }
     ]
   },
@@ -188,6 +202,16 @@
       {
         "dica": "marinheiro/brócolis",
         "valor": "olivia palito"
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "palavra": "Ovos de avestruz",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "avestruz"
       }
     ]
   },
@@ -236,6 +260,16 @@
     ]
   },
   {
+    "id": 125,
+    "palavra": "frango",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "frango"
+      }
+    ]
+  },
+  {
     "id": 129,
     "palavra": "Anitta",
     "dicas": [
@@ -246,12 +280,36 @@
     ]
   },
   {
+    "id": 133,
+    "palavra": "pato",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "pato"
+      }
+    ]
+  },
+  {
     "id": 135,
     "palavra": "Pé de galinha",
     "dicas": [
       {
         "dica": "pipa",
         "valor": "linha"
+      },
+      {
+        "dica": "animal",
+        "valor": "galinha"
+      }
+    ]
+  },
+  {
+    "id": 137,
+    "palavra": "Asas de frango",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "frango"
       }
     ]
   },
@@ -280,12 +338,62 @@
     ]
   },
   {
+    "id": 149,
+    "palavra": "Regata",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "gato"
+      }
+    ]
+  },
+  {
+    "id": 150,
+    "palavra": "Pés de porco",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "porco"
+      }
+    ]
+  },
+  {
+    "id": 151,
+    "palavra": "barriga de porco",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "porco"
+      }
+    ]
+  },
+  {
+    "id": 161,
+    "palavra": "Corno",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "boi"
+      }
+    ]
+  },
+  {
     "id": 166,
     "palavra": "curandeira",
     "dicas": [
       {
         "dica": "eira/beira",
         "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 170,
+    "palavra": "cavalo",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "cavalo"
       }
     ]
   },
@@ -334,6 +442,16 @@
     ]
   },
   {
+    "id": 181,
+    "palavra": "sapato",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "pato"
+      }
+    ]
+  },
+  {
     "id": 183,
     "palavra": "Shaobing",
     "dicas": [
@@ -364,11 +482,21 @@
     ]
   },
   {
+    "id": 192,
+    "palavra": "asas de pato",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "pato"
+      }
+    ]
+  },
+  {
     "id": 205,
     "palavra": "cascavel",
     "dicas": [
       {
-        "dica": "sogra",
+        "dica": "sogra/animal",
         "valor": "cobra"
       }
     ]
@@ -452,12 +580,62 @@
     ]
   },
   {
+    "id": 230,
+    "palavra": "Banha",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "porco"
+      }
+    ]
+  },
+  {
+    "id": 233,
+    "palavra": "Monstro",
+    "dicas": [
+      {
+        "dica": "energético",
+        "valor": "monster"
+      }
+    ]
+  },
+  {
+    "id": 234,
+    "palavra": "Pimenta verde",
+    "dicas": [
+      {
+        "dica": "cor",
+        "valor": "verde"
+      }
+    ]
+  },
+  {
     "id": 240,
     "palavra": "Corpo de bombeiros",
     "dicas": [
       {
         "dica": "eira/beira",
         "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 242,
+    "palavra": "Carne de porco",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "porco"
+      }
+    ]
+  },
+  {
+    "id": 244,
+    "palavra": "Dinossauro",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "dinossauro"
       }
     ]
   },
@@ -492,6 +670,16 @@
     ]
   },
   {
+    "id": 275,
+    "palavra": "Cisne",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "cisne"
+      }
+    ]
+  },
+  {
     "id": 281,
     "palavra": "banheira",
     "dicas": [
@@ -508,6 +696,30 @@
       {
         "dica": "eira/beira",
         "valor": "eira"
+      },
+      {
+        "dica": "animal",
+        "valor": "cachorro"
+      }
+    ]
+  },
+  {
+    "id": 284,
+    "palavra": "Grilo",
+    "dicas": [
+      {
+        "dica": "animal/inseto",
+        "valor": "grilo"
+      }
+    ]
+  },
+  {
+    "id": 290,
+    "palavra": "hamster",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "hamster"
       }
     ]
   },
@@ -532,12 +744,64 @@
     ]
   },
   {
+    "id": 301,
+    "palavra": "hipopótamo",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "hipopótamo"
+      }
+    ]
+  },
+  {
     "id": 303,
     "palavra": "Fronha de travesseiro",
     "dicas": [
       {
         "dica": "eira/beira",
         "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 305,
+    "palavra": "Namorado",
+    "dicas": [
+      {
+        "dica": "peixe",
+        "valor": "namorado"
+      },
+      {
+        "dica": "animal",
+        "valor": "peixe"
+      }
+    ]
+  },
+  {
+    "id": 311,
+    "palavra": "Rato",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "rato"
+      }
+    ]
+  },
+  {
+    "id": 317,
+    "palavra": "Sun Wukong",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "macaco"
+      },
+      {
+        "dica": "rei",
+        "valor": "rei macaco"
+      },
+      {
+        "dica": "sol",
+        "valor": "sun"
       }
     ]
   },
@@ -588,6 +852,16 @@
       {
         "dica": "hawaii",
         "valor": "ula"
+      }
+    ]
+  },
+  {
+    "id": 336,
+    "palavra": "Mickey",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "rato"
       }
     ]
   },
@@ -652,6 +926,10 @@
       {
         "dica": "transporte",
         "valor": "transporte"
+      },
+      {
+        "dica": "animal",
+        "valor": "boi"
       }
     ]
   },
@@ -676,6 +954,26 @@
       {
         "dica": "balão",
         "valor": "up"
+      }
+    ]
+  },
+  {
+    "id": 382,
+    "palavra": "cão de pradaria",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "cão"
+      }
+    ]
+  },
+  {
+    "id": 384,
+    "palavra": "Patinho Feio",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "pato"
       }
     ]
   },
@@ -708,6 +1006,16 @@
     ]
   },
   {
+    "id": 396,
+    "palavra": "Jasmim",
+    "dicas": [
+      {
+        "dica": "tapete",
+        "valor": "aladim"
+      }
+    ]
+  },
+  {
     "id": 413,
     "palavra": "mostarda",
     "dicas": [
@@ -734,6 +1042,10 @@
       {
         "dica": "palhaço",
         "valor": "it"
+      },
+      {
+        "dica": "animal",
+        "valor": "vaca"
       }
     ]
   },
@@ -744,6 +1056,20 @@
       {
         "dica": "dinheiro",
         "valor": "yuan"
+      }
+    ]
+  },
+  {
+    "id": 425,
+    "palavra": "Borboleta",
+    "dicas": [
+      {
+        "dica": "animal/inseto",
+        "valor": ""
+      },
+      {
+        "dica": "borboleta",
+        "valor": ""
       }
     ]
   },
@@ -768,12 +1094,36 @@
     ]
   },
   {
+    "id": 434,
+    "palavra": "carne de porco assada",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "porco"
+      }
+    ]
+  },
+  {
     "id": 441,
     "palavra": "sopa de galinha",
     "dicas": [
       {
         "dica": "pipa",
         "valor": "linha"
+      },
+      {
+        "dica": "animal",
+        "valor": "galinha"
+      }
+    ]
+  },
+  {
+    "id": 455,
+    "palavra": "sogra",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "cobra"
       }
     ]
   },
@@ -788,6 +1138,16 @@
     ]
   },
   {
+    "id": 459,
+    "palavra": "rinoceronte",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "rinoceronte"
+      }
+    ]
+  },
+  {
     "id": 463,
     "palavra": "Vomitar",
     "dicas": [
@@ -798,12 +1158,26 @@
     ]
   },
   {
+    "id": 477,
+    "palavra": "Esquilo voador",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "esquilo"
+      }
+    ]
+  },
+  {
     "id": 478,
     "palavra": "Capricórnio",
     "dicas": [
       {
         "dica": "dinheiro/pobre/primo",
         "valor": "rico"
+      },
+      {
+        "dica": "animal",
+        "valor": "cabra"
       }
     ]
   },
@@ -944,12 +1318,32 @@
     ]
   },
   {
+    "id": 558,
+    "palavra": "lesma",
+    "dicas": [
+      {
+        "dica": "animal/inseto",
+        "valor": "lesma"
+      }
+    ]
+  },
+  {
     "id": 561,
     "palavra": "poupança",
     "dicas": [
       {
         "dica": "balão",
         "valor": "up"
+      }
+    ]
+  },
+  {
+    "id": 572,
+    "palavra": "Centopéia",
+    "dicas": [
+      {
+        "dica": "animal/inseto",
+        "valor": "centopéia"
       }
     ]
   },
@@ -1014,6 +1408,16 @@
     ]
   },
   {
+    "id": 595,
+    "palavra": "Tartaruga Marinha",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "tartaruga"
+      }
+    ]
+  },
+  {
     "id": 600,
     "palavra": "Pulseira",
     "dicas": [
@@ -1072,6 +1476,36 @@
     ]
   },
   {
+    "id": 632,
+    "palavra": "sol",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "macaco"
+      }
+    ]
+  },
+  {
+    "id": 652,
+    "palavra": "gato",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "gato"
+      }
+    ]
+  },
+  {
+    "id": 654,
+    "palavra": "garrafa térmica",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "girafa"
+      }
+    ]
+  },
+  {
     "id": 658,
     "palavra": "Bonitinho",
     "dicas": [
@@ -1088,6 +1522,10 @@
       {
         "dica": "pipa",
         "valor": "linha"
+      },
+      {
+        "dica": "animal",
+        "valor": "camarão"
       }
     ]
   },
@@ -1164,6 +1602,26 @@
     ]
   },
   {
+    "id": 696,
+    "palavra": "Frango",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "frango"
+      }
+    ]
+  },
+  {
+    "id": 702,
+    "palavra": "Pangolim",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "pangolim"
+      }
+    ]
+  },
+  {
     "id": 705,
     "palavra": "Joelheiras",
     "dicas": [
@@ -1184,12 +1642,26 @@
     ]
   },
   {
+    "id": 708,
+    "palavra": "Hipopótamo",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "hipopótamo"
+      }
+    ]
+  },
+  {
     "id": 709,
     "palavra": "lula",
     "dicas": [
       {
         "dica": "hawaii",
         "valor": "ula"
+      },
+      {
+        "dica": "animal",
+        "valor": "lula"
       }
     ]
   },
@@ -1204,12 +1676,36 @@
     ]
   },
   {
+    "id": 713,
+    "palavra": "Pigmento",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "porco"
+      }
+    ]
+  },
+  {
     "id": 718,
     "palavra": "caranguejo eremita",
     "dicas": [
       {
         "dica": "palhaço",
         "valor": "it"
+      },
+      {
+        "dica": "animal",
+        "valor": "caranguejo"
+      }
+    ]
+  },
+  {
+    "id": 720,
+    "palavra": "Tigre",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "tigre"
       }
     ]
   },
@@ -1230,6 +1726,10 @@
       {
         "dica": "caxumba",
         "valor": "ing"
+      },
+      {
+        "dica": "animal",
+        "valor": "gato"
       }
     ]
   },
@@ -1258,6 +1758,16 @@
       {
         "dica": "religião/ritual",
         "valor": "rito"
+      }
+    ]
+  },
+  {
+    "id": 737,
+    "palavra": "Barata",
+    "dicas": [
+      {
+        "dica": "animal/inseto",
+        "valor": "barata"
       }
     ]
   },
@@ -1320,12 +1830,46 @@
     ]
   },
   {
+    "id": 768,
+    "palavra": "labrador",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "cachorro"
+      }
+    ]
+  },
+  {
+    "id": 772,
+    "palavra": "asas de frango grelhado",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "frango"
+      },
+      {
+        "dica": "país",
+        "valor": "frança/angola"
+      }
+    ]
+  },
+  {
     "id": 779,
     "palavra": "Relógio",
     "dicas": [
       {
         "dica": "giovane",
         "valor": "gio"
+      }
+    ]
+  },
+  {
+    "id": 788,
+    "palavra": "sapatos de couro",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "pato"
       }
     ]
   },
@@ -1354,6 +1898,16 @@
       {
         "dica": "faca/facada",
         "valor": "rita"
+      }
+    ]
+  },
+  {
+    "id": 799,
+    "palavra": "macacão",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "macaco"
       }
     ]
   },
@@ -1414,6 +1968,10 @@
       {
         "dica": "eira/beira",
         "valor": "eira"
+      },
+      {
+        "dica": "animal",
+        "valor": "carneiro"
       }
     ]
   },
@@ -1424,6 +1982,16 @@
       {
         "dica": "palhaço",
         "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 840,
+    "palavra": "Peixe tropical",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "peixe"
       }
     ]
   },
@@ -1476,6 +2044,16 @@
       {
         "dica": "palhaço",
         "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 864,
+    "palavra": "ópera",
+    "dicas": [
+      {
+        "dica": "alma/espírito",
+        "valor": "fantasma"
       }
     ]
   },
@@ -1540,6 +2118,56 @@
     ]
   },
   {
+    "id": 891,
+    "palavra": "mural",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "vaca"
+      }
+    ]
+  },
+  {
+    "id": 897,
+    "palavra": "porco",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "porco"
+      }
+    ]
+  },
+  {
+    "id": 899,
+    "palavra": "arroz de pato",
+    "dicas": [
+      {
+        "dica": "anomal",
+        "valor": "pato"
+      }
+    ]
+  },
+  {
+    "id": 900,
+    "palavra": "espinafre",
+    "dicas": [
+      {
+        "dica": "marinheiro",
+        "valor": "popeye"
+      }
+    ]
+  },
+  {
+    "id": 901,
+    "palavra": "peru",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "peru"
+      }
+    ]
+  },
+  {
     "id": 903,
     "palavra": "maricas",
     "dicas": [
@@ -1560,6 +2188,36 @@
     ]
   },
   {
+    "id": 906,
+    "palavra": "Fénix",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "fénix"
+      }
+    ]
+  },
+  {
+    "id": 908,
+    "palavra": "Peixes",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "peixe"
+      }
+    ]
+  },
+  {
+    "id": 913,
+    "palavra": "cachalote",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "baleia"
+      }
+    ]
+  },
+  {
     "id": 917,
     "palavra": "Pães fritos",
     "dicas": [
@@ -1574,6 +2232,16 @@
       {
         "dica": "religião/ritual",
         "valor": "rito"
+      }
+    ]
+  },
+  {
+    "id": 918,
+    "palavra": "Golfinho",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "golfinho"
       }
     ]
   },
@@ -1632,12 +2300,52 @@
     ]
   },
   {
+    "id": 950,
+    "palavra": "martelo",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "tubarão"
+      }
+    ]
+  },
+  {
+    "id": 954,
+    "palavra": "Louva a Deus",
+    "dicas": [
+      {
+        "dica": "animal/inseto",
+        "valor": "louva-a-deus"
+      }
+    ]
+  },
+  {
+    "id": 955,
+    "palavra": "coruja",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "coruja"
+      }
+    ]
+  },
+  {
     "id": 971,
     "palavra": "roupas",
     "dicas": [
       {
         "dica": "balão",
         "valor": "up"
+      }
+    ]
+  },
+  {
+    "id": 972,
+    "palavra": "Ágata",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "gato"
       }
     ]
   },
@@ -1740,12 +2448,36 @@
     ]
   },
   {
+    "id": 1023,
+    "palavra": "camelo",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "camelo"
+      }
+    ]
+  },
+  {
     "id": 1027,
     "palavra": "Patins em linha",
     "dicas": [
       {
         "dica": "pipa",
         "valor": "linha"
+      },
+      {
+        "dica": "animal",
+        "valor": "pato"
+      }
+    ]
+  },
+  {
+    "id": 1032,
+    "palavra": "Tartaruga",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "tartaruga"
       }
     ]
   },
@@ -1780,6 +2512,16 @@
     ]
   },
   {
+    "id": 1055,
+    "palavra": "Coral",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "cobra"
+      }
+    ]
+  },
+  {
     "id": 1063,
     "palavra": "chá preto",
     "dicas": [
@@ -1810,6 +2552,26 @@
     ]
   },
   {
+    "id": 1071,
+    "palavra": "casinha de cachorro",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "cachorro"
+      }
+    ]
+  },
+  {
+    "id": 1075,
+    "palavra": "baleia",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "baleia"
+      }
+    ]
+  },
+  {
     "id": 1076,
     "palavra": "Lixeira de reciclagem",
     "dicas": [
@@ -1826,6 +2588,26 @@
       {
         "dica": "palhaço",
         "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 1078,
+    "palavra": "vampiro",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "morcego"
+      }
+    ]
+  },
+  {
+    "id": 1079,
+    "palavra": "pomba branca",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "pomba"
       }
     ]
   },
@@ -1850,6 +2632,16 @@
     ]
   },
   {
+    "id": 1100,
+    "palavra": "Mandril",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "mandril"
+      }
+    ]
+  },
+  {
     "id": 1101,
     "palavra": "carro elétrico",
     "dicas": [
@@ -1860,6 +2652,16 @@
       {
         "dica": "dinheiro/pobre/primo",
         "valor": "rico"
+      }
+    ]
+  },
+  {
+    "id": 1105,
+    "palavra": "Baleia",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "baleia"
       }
     ]
   },
@@ -1938,12 +2740,42 @@
     ]
   },
   {
+    "id": 1128,
+    "palavra": "Minnie",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "rato"
+      }
+    ]
+  },
+  {
+    "id": 1140,
+    "palavra": "Tartatura",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "tartaruga"
+      }
+    ]
+  },
+  {
     "id": 1141,
     "palavra": "ônibus",
     "dicas": [
       {
         "dica": "transporte",
         "valor": "transporte"
+      }
+    ]
+  },
+  {
+    "id": 1144,
+    "palavra": "Onda de cachorro maluco",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "cachorro"
       }
     ]
   },
@@ -1968,6 +2800,26 @@
     ]
   },
   {
+    "id": 1163,
+    "palavra": "Elefante",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "elefante"
+      }
+    ]
+  },
+  {
+    "id": 1164,
+    "palavra": "Macaco",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "macaco"
+      }
+    ]
+  },
+  {
     "id": 1172,
     "palavra": "Manga curta",
     "dicas": [
@@ -1988,6 +2840,30 @@
       {
         "dica": "pimenta",
         "valor": "ard"
+      },
+      {
+        "dica": "animal",
+        "valor": "sardinha"
+      }
+    ]
+  },
+  {
+    "id": 1179,
+    "palavra": "caramujos",
+    "dicas": [
+      {
+        "dica": "animal/inseto",
+        "valor": "caramujo"
+      }
+    ]
+  },
+  {
+    "id": 1182,
+    "palavra": "Empatar",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "pato"
       }
     ]
   },
@@ -2008,6 +2884,10 @@
       {
         "dica": "saúde",
         "valor": "sus"
+      },
+      {
+        "dica": "animal",
+        "valor": "peixe"
       }
     ]
   },
@@ -2032,12 +2912,32 @@
     ]
   },
   {
+    "id": 1192,
+    "palavra": "rei",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "macaco/leão"
+      }
+    ]
+  },
+  {
     "id": 1194,
     "palavra": "Cholocate preto",
     "dicas": [
       {
         "dica": "cu",
         "valor": "reto"
+      }
+    ]
+  },
+  {
+    "id": 1200,
+    "palavra": "fantasma",
+    "dicas": [
+      {
+        "dica": "ópera",
+        "valor": "fantasma"
       }
     ]
   },
@@ -2062,6 +2962,16 @@
     ]
   },
   {
+    "id": 1207,
+    "palavra": "corvo",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "corvo"
+      }
+    ]
+  },
+  {
     "id": 1209,
     "palavra": "Super homen",
     "dicas": [
@@ -2082,12 +2992,56 @@
     ]
   },
   {
+    "id": 1212,
+    "palavra": "Toque piano para a vaca",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "vaca"
+      }
+    ]
+  },
+  {
+    "id": 1214,
+    "palavra": "Nariz",
+    "dicas": [
+      {
+        "dica": "hulk",
+        "valor": "nariz"
+      }
+    ]
+  },
+  {
+    "id": 1215,
+    "palavra": "Ang Gu Kueh",
+    "dicas": [
+      {
+        "dica": "apresentador",
+        "valor": "gugu"
+      }
+    ]
+  },
+  {
     "id": 1224,
     "palavra": "libélula",
     "dicas": [
       {
         "dica": "hawaii",
         "valor": "ula"
+      },
+      {
+        "dica": "animal",
+        "valor": "lula"
+      }
+    ]
+  },
+  {
+    "id": 1237,
+    "palavra": "Gato branco",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "gato"
       }
     ]
   },
@@ -2102,12 +3056,42 @@
     ]
   },
   {
+    "id": 1247,
+    "palavra": "orelhas de porco",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "porco"
+      }
+    ]
+  },
+  {
+    "id": 1249,
+    "palavra": "golden retriever",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "cachorro"
+      }
+    ]
+  },
+  {
     "id": 1250,
     "palavra": "roupa de baixo",
     "dicas": [
       {
         "dica": "balão",
         "valor": "up"
+      }
+    ]
+  },
+  {
+    "id": 1254,
+    "palavra": "fatias de porco",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "porco"
       }
     ]
   },
@@ -2126,6 +3110,16 @@
       {
         "dica": "religião/ritual",
         "valor": "rito"
+      }
+    ]
+  },
+  {
+    "id": 1273,
+    "palavra": "Festival do Barco-Dragão",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "dragão"
       }
     ]
   },
@@ -2174,6 +3168,66 @@
     ]
   },
   {
+    "id": 1294,
+    "palavra": "aranha",
+    "dicas": [
+      {
+        "dica": "animal/inseto",
+        "valor": "aranha"
+      }
+    ]
+  },
+  {
+    "id": 1299,
+    "palavra": "pulga",
+    "dicas": [
+      {
+        "dica": "animal/inseto",
+        "valor": "pulga"
+      }
+    ]
+  },
+  {
+    "id": 1300,
+    "palavra": "morsa",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "morsa"
+      }
+    ]
+  },
+  {
+    "id": 1302,
+    "palavra": "Fantasmas prendem pessoas",
+    "dicas": [
+      {
+        "dica": "ópera",
+        "valor": "fantasma"
+      }
+    ]
+  },
+  {
+    "id": 1313,
+    "palavra": "Crocodilo",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "crocodilo"
+      }
+    ]
+  },
+  {
+    "id": 1317,
+    "palavra": "Camarão",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "camarão"
+      }
+    ]
+  },
+  {
     "id": 1318,
     "palavra": "gás lacrimogêneo",
     "dicas": [
@@ -2194,6 +3248,16 @@
     ]
   },
   {
+    "id": 1324,
+    "palavra": "Melhor amigo",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "cachorro"
+      }
+    ]
+  },
+  {
     "id": 1329,
     "palavra": "garoupa",
     "dicas": [
@@ -2204,12 +3268,52 @@
     ]
   },
   {
+    "id": 1330,
+    "palavra": "panda",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "panda"
+      }
+    ]
+  },
+  {
+    "id": 1332,
+    "palavra": "animal",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "animal"
+      }
+    ]
+  },
+  {
     "id": 1354,
     "palavra": "Peito de ameixa",
     "dicas": [
       {
         "dica": "palhaço",
         "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 1355,
+    "palavra": "gato civeta",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "gato"
+      }
+    ]
+  },
+  {
+    "id": 1358,
+    "palavra": "esquilo",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "esquilo"
       }
     ]
   },
@@ -2288,6 +3392,16 @@
     ]
   },
   {
+    "id": 1403,
+    "palavra": "Carangueijo",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "caranguejo"
+      }
+    ]
+  },
+  {
     "id": 1404,
     "palavra": "Esqueiro",
     "dicas": [
@@ -2342,6 +3456,26 @@
     ]
   },
   {
+    "id": 1431,
+    "palavra": "Mosca",
+    "dicas": [
+      {
+        "dica": "animal/inseto",
+        "valor": "mosca"
+      }
+    ]
+  },
+  {
+    "id": 1433,
+    "palavra": "pés de pato",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "pato"
+      }
+    ]
+  },
+  {
     "id": 1437,
     "palavra": "Paris",
     "dicas": [
@@ -2358,6 +3492,10 @@
       {
         "dica": "cu",
         "valor": "reto"
+      },
+      {
+        "dica": "animal",
+        "valor": "gato"
       }
     ]
   },
@@ -2396,12 +3534,42 @@
     ]
   },
   {
+    "id": 1468,
+    "palavra": "baiacu",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "peixe"
+      }
+    ]
+  },
+  {
+    "id": 1470,
+    "palavra": "Tubarão",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "tubarão"
+      }
+    ]
+  },
+  {
     "id": 1484,
     "palavra": "Peking",
     "dicas": [
       {
         "dica": "caxumba",
         "valor": "ing"
+      }
+    ]
+  },
+  {
+    "id": 1488,
+    "palavra": "gafanhoto",
+    "dicas": [
+      {
+        "dica": "animal/inseto",
+        "valor": "gafanhoto"
       }
     ]
   },
@@ -2432,6 +3600,10 @@
       {
         "dica": "índio",
         "valor": "oca"
+      },
+      {
+        "dica": "animal/inseto",
+        "valor": "minhoca"
       }
     ]
   },
@@ -2442,6 +3614,10 @@
       {
         "dica": "macacao",
         "valor": "chimpanzé"
+      },
+      {
+        "dica": "animal",
+        "valor": "macaco"
       }
     ]
   },
@@ -2486,6 +3662,10 @@
       {
         "dica": "barbie",
         "valor": "ken"
+      },
+      {
+        "dica": "animal",
+        "valor": "girafa"
       }
     ]
   },
@@ -2496,6 +3676,10 @@
       {
         "dica": "ovelha",
         "valor": "ovelha"
+      },
+      {
+        "dica": "animal",
+        "valor": "alpaca"
       }
     ]
   },
@@ -2520,12 +3704,42 @@
     ]
   },
   {
+    "id": 1523,
+    "palavra": "caracol de rio",
+    "dicas": [
+      {
+        "dica": "animal/inseto",
+        "valor": "caracol"
+      }
+    ]
+  },
+  {
     "id": 1524,
     "palavra": "Músculo",
     "dicas": [
       {
         "dica": "cu",
         "valor": "culo"
+      }
+    ]
+  },
+  {
+    "id": 1528,
+    "palavra": "sapatos de caminhada",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "pato"
+      }
+    ]
+  },
+  {
+    "id": 1530,
+    "palavra": "Pescoço de frango",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "frango"
       }
     ]
   },
@@ -2546,6 +3760,10 @@
       {
         "dica": "cair do céu",
         "valor": "cair do céu"
+      },
+      {
+        "dica": "animal",
+        "valor": "peixe"
       }
     ]
   },
@@ -2560,12 +3778,52 @@
     ]
   },
   {
+    "id": 1551,
+    "palavra": "Tubarão branco",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "tubarão"
+      }
+    ]
+  },
+  {
     "id": 1563,
     "palavra": "fita adesiva",
     "dicas": [
       {
         "dica": "palhaço",
         "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 1568,
+    "palavra": "Carne de porco assada",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "porco"
+      }
+    ]
+  },
+  {
+    "id": 1571,
+    "palavra": "Caranguejo",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "caranguejo"
+      }
+    ]
+  },
+  {
+    "id": 1572,
+    "palavra": "Gato sortudo",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "gato"
       }
     ]
   },
@@ -2590,6 +3848,16 @@
     ]
   },
   {
+    "id": 1696,
+    "palavra": "Galinha",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "galinha"
+      }
+    ]
+  },
+  {
     "id": 1697,
     "palavra": "arroz frito",
     "dicas": [
@@ -2604,6 +3872,36 @@
       {
         "dica": "religião/ritual",
         "valor": "rito"
+      }
+    ]
+  },
+  {
+    "id": 1698,
+    "palavra": "boi",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "boi"
+      }
+    ]
+  },
+  {
+    "id": 1700,
+    "palavra": "Escorpião",
+    "dicas": [
+      {
+        "dica": "animal/inseto",
+        "valor": "escorpião"
+      }
+    ]
+  },
+  {
+    "id": 1701,
+    "palavra": "Cachorro",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "cachorro"
       }
     ]
   },
@@ -2658,6 +3956,46 @@
     ]
   },
   {
+    "id": 1736,
+    "palavra": "Leão",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "leão"
+      }
+    ]
+  },
+  {
+    "id": 1737,
+    "palavra": "leão marinho",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "leão"
+      }
+    ]
+  },
+  {
+    "id": 1743,
+    "palavra": "Polvo",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "polvo"
+      }
+    ]
+  },
+  {
+    "id": 1744,
+    "palavra": "foca",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "foca"
+      }
+    ]
+  },
+  {
     "id": 1745,
     "palavra": "óleo de cozinha",
     "dicas": [
@@ -2668,12 +4006,52 @@
     ]
   },
   {
+    "id": 1746,
+    "palavra": "Búfalo",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "búfalo"
+      }
+    ]
+  },
+  {
     "id": 1750,
     "palavra": "Matemática",
     "dicas": [
       {
         "dica": "matéria",
         "valor": "matéria"
+      }
+    ]
+  },
+  {
+    "id": 1759,
+    "palavra": "Sapo",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "sapo"
+      }
+    ]
+  },
+  {
+    "id": 1760,
+    "palavra": "dromedário",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "dromedário"
+      }
+    ]
+  },
+  {
+    "id": 1768,
+    "palavra": "Peixe",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "peixe"
       }
     ]
   },
@@ -2698,6 +4076,10 @@
       {
         "dica": "cu",
         "valor": "culo"
+      },
+      {
+        "dica": "animal",
+        "valor": "macaco"
       }
     ]
   },
@@ -2722,6 +4104,26 @@
     ]
   },
   {
+    "id": 1787,
+    "palavra": "Caranguejo peludo",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "caranguejo"
+      }
+    ]
+  },
+  {
+    "id": 1790,
+    "palavra": "Touro",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "touro"
+      }
+    ]
+  },
+  {
     "id": 1795,
     "palavra": "Briga",
     "dicas": [
@@ -2738,6 +4140,16 @@
       {
         "dica": "dinheiro/pobre/rico/primo",
         "valor": "rica"
+      }
+    ]
+  },
+  {
+    "id": 1799,
+    "palavra": "passarinho",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "pássaro"
       }
     ]
   }
