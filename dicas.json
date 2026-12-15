@@ -10,12 +10,50 @@
     ]
   },
   {
+    "id": 12,
+    "palavra": "Tuberculose",
+    "dicas": [
+      {
+        "dica": "cu",
+        "valor": "culo"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "palavra": "leite de mamão",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
     "id": 19,
     "palavra": "Faca de cozinha",
     "dicas": [
       {
         "dica": "lobisomem",
         "valor": "faca"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "palavra": "Escritor",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      },
+      {
+        "dica": "faca/facada",
+        "valor": "rita"
+      },
+      {
+        "dica": "religião/ritual",
+        "valor": "rito"
       }
     ]
   },
@@ -60,6 +98,24 @@
     ]
   },
   {
+    "id": 57,
+    "palavra": "Noodles fritos",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      },
+      {
+        "dica": "faca/facada",
+        "valor": "rita"
+      },
+      {
+        "dica": "religião/ritual",
+        "valor": "rito"
+      }
+    ]
+  },
+  {
     "id": 68,
     "palavra": "Enfermeira",
     "dicas": [
@@ -70,12 +126,40 @@
     ]
   },
   {
+    "id": 72,
+    "palavra": "Buda",
+    "dicas": [
+      {
+        "dica": "cu",
+        "valor": "bunda"
+      },
+      {
+        "dica": "merda/cocô/bosta/estrume",
+        "valor": "adubo"
+      }
+    ]
+  },
+  {
     "id": 84,
     "palavra": "pele de carneiro",
     "dicas": [
       {
         "dica": "eira/beira",
         "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "palavra": "batata frita",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      },
+      {
+        "dica": "faca/facada",
+        "valor": "rita"
       }
     ]
   },
@@ -94,12 +178,70 @@
     ]
   },
   {
+    "id": 87,
+    "palavra": "palito de fósforo",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      },
+      {
+        "dica": "marinheiro/brócolis",
+        "valor": "olivia palito"
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "palavra": "Brinquedo",
+    "dicas": [
+      {
+        "dica": "queijo",
+        "valor": "brie"
+      }
+    ]
+  },
+  {
     "id": 106,
     "palavra": "Mosquiteiro",
     "dicas": [
       {
         "dica": "eira/beira",
         "valor": "eira"
+      },
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 112,
+    "palavra": "Biscoitos Sanduíche",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 122,
+    "palavra": "Sprite",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 129,
+    "palavra": "Anitta",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
       }
     ]
   },
@@ -114,12 +256,26 @@
     ]
   },
   {
+    "id": 143,
+    "palavra": "Supermercado",
+    "dicas": [
+      {
+        "dica": "balão",
+        "valor": "up"
+      }
+    ]
+  },
+  {
     "id": 146,
     "palavra": "monitor",
     "dicas": [
       {
         "dica": "rotina",
         "valor": "rotina"
+      },
+      {
+        "dica": "palhaço",
+        "valor": "it"
       }
     ]
   },
@@ -148,12 +304,52 @@
     ]
   },
   {
+    "id": 175,
+    "palavra": "Gastroenterite",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 179,
+    "palavra": "roupa de banho",
+    "dicas": [
+      {
+        "dica": "balão",
+        "valor": "up"
+      }
+    ]
+  },
+  {
+    "id": 180,
+    "palavra": "hesite",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
     "id": 183,
     "palavra": "Shaobing",
     "dicas": [
       {
         "dica": "caxumba",
         "valor": "ing"
+      }
+    ]
+  },
+  {
+    "id": 186,
+    "palavra": "cobertor elétrico",
+    "dicas": [
+      {
+        "dica": "dinheiro/pobre/primo",
+        "valor": "rico"
       }
     ]
   },
@@ -206,6 +402,36 @@
     ]
   },
   {
+    "id": 210,
+    "palavra": "brilho labial",
+    "dicas": [
+      {
+        "dica": "queijo",
+        "valor": "brie"
+      }
+    ]
+  },
+  {
+    "id": 216,
+    "palavra": "Diretor",
+    "dicas": [
+      {
+        "dica": "cu",
+        "valor": "reto"
+      }
+    ]
+  },
+  {
+    "id": 219,
+    "palavra": "molho de mostarda",
+    "dicas": [
+      {
+        "dica": "pimenta",
+        "valor": "ard"
+      }
+    ]
+  },
+  {
     "id": 220,
     "palavra": "Dinheiro",
     "dicas": [
@@ -216,12 +442,42 @@
     ]
   },
   {
+    "id": 222,
+    "palavra": "fogão elétrico",
+    "dicas": [
+      {
+        "dica": "dinheiro/pobre/primo",
+        "valor": "rico"
+      }
+    ]
+  },
+  {
     "id": 240,
     "palavra": "Corpo de bombeiros",
     "dicas": [
       {
         "dica": "eira/beira",
         "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 254,
+    "palavra": "brilho",
+    "dicas": [
+      {
+        "dica": "queijo",
+        "valor": "brie"
+      }
+    ]
+  },
+  {
+    "id": 258,
+    "palavra": "Pardal",
+    "dicas": [
+      {
+        "dica": "pimenta",
+        "valor": "ard"
       }
     ]
   },
@@ -296,12 +552,32 @@
     ]
   },
   {
+    "id": 320,
+    "palavra": "Chá com leite",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
     "id": 324,
     "palavra": "Travesseiro",
     "dicas": [
       {
         "dica": "eira/beira",
         "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 333,
+    "palavra": "Hospital",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
       }
     ]
   },
@@ -322,6 +598,36 @@
       {
         "dica": "violência",
         "valor": "soco"
+      }
+    ]
+  },
+  {
+    "id": 347,
+    "palavra": "óleo picante",
+    "dicas": [
+      {
+        "dica": "marinheiro/brócolis",
+        "valor": "óleo de oliva (olívia palito)"
+      }
+    ]
+  },
+  {
+    "id": 350,
+    "palavra": "leite de cabra",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 352,
+    "palavra": "leite",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
       }
     ]
   },
@@ -360,6 +666,20 @@
     ]
   },
   {
+    "id": 375,
+    "palavra": "Guarda-roupa",
+    "dicas": [
+      {
+        "dica": "pimenta",
+        "valor": "ard"
+      },
+      {
+        "dica": "balão",
+        "valor": "up"
+      }
+    ]
+  },
+  {
     "id": 385,
     "palavra": "Suco de amoreira",
     "dicas": [
@@ -388,12 +708,52 @@
     ]
   },
   {
+    "id": 413,
+    "palavra": "mostarda",
+    "dicas": [
+      {
+        "dica": "pimenta",
+        "valor": "ard"
+      }
+    ]
+  },
+  {
+    "id": 415,
+    "palavra": "ventilador elétrico",
+    "dicas": [
+      {
+        "dica": "dinheiro/pobre/primo",
+        "valor": "rico"
+      }
+    ]
+  },
+  {
+    "id": 417,
+    "palavra": "Leite de vaca",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
     "id": 421,
     "palavra": "Dinastia Yuan",
     "dicas": [
       {
         "dica": "dinheiro",
         "valor": "yuan"
+      }
+    ]
+  },
+  {
+    "id": 426,
+    "palavra": "leite de morango",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
       }
     ]
   },
@@ -418,12 +778,52 @@
     ]
   },
   {
+    "id": 456,
+    "palavra": "mercado ao entardecer",
+    "dicas": [
+      {
+        "dica": "pimenta",
+        "valor": "ard"
+      }
+    ]
+  },
+  {
+    "id": 463,
+    "palavra": "Vomitar",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 478,
+    "palavra": "Capricórnio",
+    "dicas": [
+      {
+        "dica": "dinheiro/pobre/primo",
+        "valor": "rico"
+      }
+    ]
+  },
+  {
     "id": 480,
     "palavra": "Rolinho primavera",
     "dicas": [
       {
         "dica": "pipa",
         "valor": "linha"
+      }
+    ]
+  },
+  {
+    "id": 483,
+    "palavra": "jardim",
+    "dicas": [
+      {
+        "dica": "pimenta",
+        "valor": "ard"
       }
     ]
   },
@@ -438,6 +838,20 @@
       {
         "dica": "josé",
         "valor": "zé da manga"
+      }
+    ]
+  },
+  {
+    "id": 503,
+    "palavra": "palito de dente",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      },
+      {
+        "dica": "marinheiro/brócolis",
+        "valor": "olivia palito"
       }
     ]
   },
@@ -458,6 +872,10 @@
       {
         "dica": "globo",
         "valor": "boninho ou boni"
+      },
+      {
+        "dica": "palhaço",
+        "valor": "it"
       }
     ]
   },
@@ -472,6 +890,16 @@
       {
         "dica": "barbie",
         "valor": "ken"
+      }
+    ]
+  },
+  {
+    "id": 525,
+    "palavra": "Lâmpada elétrica",
+    "dicas": [
+      {
+        "dica": "dinheiro/pobre/rico/primo",
+        "valor": "rica"
       }
     ]
   },
@@ -512,6 +940,36 @@
       {
         "dica": "saúde",
         "valor": "sus"
+      }
+    ]
+  },
+  {
+    "id": 561,
+    "palavra": "poupança",
+    "dicas": [
+      {
+        "dica": "balão",
+        "valor": "up"
+      }
+    ]
+  },
+  {
+    "id": 575,
+    "palavra": "Escrituras budistas",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 580,
+    "palavra": "Primitivo",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
       }
     ]
   },
@@ -572,6 +1030,20 @@
       {
         "dica": "giovane",
         "valor": "gio"
+      },
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 619,
+    "palavra": "Aquecendo roupas",
+    "dicas": [
+      {
+        "dica": "balão",
+        "valor": "up"
       }
     ]
   },
@@ -600,12 +1072,42 @@
     ]
   },
   {
+    "id": 658,
+    "palavra": "Bonitinho",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
     "id": 666,
     "palavra": "bolinhos de camarão",
     "dicas": [
       {
         "dica": "pipa",
         "valor": "linha"
+      }
+    ]
+  },
+  {
+    "id": 672,
+    "palavra": "óleo de amendoim",
+    "dicas": [
+      {
+        "dica": "marinheiro/brócolis",
+        "valor": "óleo de oliva (olívia palito)"
+      }
+    ]
+  },
+  {
+    "id": 682,
+    "palavra": "mostarda em conserva",
+    "dicas": [
+      {
+        "dica": "pimenta",
+        "valor": "ard"
       }
     ]
   },
@@ -630,12 +1132,54 @@
     ]
   },
   {
+    "id": 688,
+    "palavra": "ovo frito",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      },
+      {
+        "dica": "faca/facada",
+        "valor": "rita"
+      },
+      {
+        "dica": "religião/ritual",
+        "valor": "rito"
+      }
+    ]
+  },
+  {
+    "id": 689,
+    "palavra": "ácido sulfúrico",
+    "dicas": [
+      {
+        "dica": "dinheiro/pobre/primo",
+        "valor": "rico"
+      },
+      {
+        "dica": "cu",
+        "valor": "furico"
+      }
+    ]
+  },
+  {
     "id": 705,
     "palavra": "Joelheiras",
     "dicas": [
       {
         "dica": "eira/beira",
         "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 707,
+    "palavra": "brincos",
+    "dicas": [
+      {
+        "dica": "queijo",
+        "valor": "brie"
       }
     ]
   },
@@ -660,12 +1204,70 @@
     ]
   },
   {
+    "id": 718,
+    "palavra": "caranguejo eremita",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 726,
+    "palavra": "americano",
+    "dicas": [
+      {
+        "dica": "dinheiro/pobre/rico/primo",
+        "valor": "rica"
+      }
+    ]
+  },
+  {
     "id": 729,
     "palavra": "Mingau branco",
     "dicas": [
       {
         "dica": "caxumba",
         "valor": "ing"
+      }
+    ]
+  },
+  {
+    "id": 730,
+    "palavra": "arquiteto",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 732,
+    "palavra": "Camarões fritos",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      },
+      {
+        "dica": "faca/facada",
+        "valor": "rita"
+      },
+      {
+        "dica": "religião/ritual",
+        "valor": "rito"
+      }
+    ]
+  },
+  {
+    "id": 742,
+    "palavra": "celebridade da internet",
+    "dicas": [
+      {
+        "dica": "queijo",
+        "valor": "brie"
       }
     ]
   },
@@ -690,6 +1292,16 @@
       {
         "dica": "eira/beira",
         "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 765,
+    "palavra": "pirulito",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
       }
     ]
   },
@@ -724,6 +1336,24 @@
       {
         "dica": "globo",
         "valor": "boninho ou boni"
+      },
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 792,
+    "palavra": "fritas",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      },
+      {
+        "dica": "faca/facada",
+        "valor": "rita"
       }
     ]
   },
@@ -748,6 +1378,36 @@
     ]
   },
   {
+    "id": 820,
+    "palavra": "Marido",
+    "dicas": [
+      {
+        "dica": "clima",
+        "valor": "arido"
+      }
+    ]
+  },
+  {
+    "id": 823,
+    "palavra": "Luz elétrica",
+    "dicas": [
+      {
+        "dica": "dinheiro/pobre/rico/primo",
+        "valor": "rica"
+      }
+    ]
+  },
+  {
+    "id": 824,
+    "palavra": "Satélite",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
     "id": 827,
     "palavra": "Carneiro",
     "dicas": [
@@ -758,12 +1418,94 @@
     ]
   },
   {
+    "id": 834,
+    "palavra": "Website",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 843,
+    "palavra": "óculos de natação",
+    "dicas": [
+      {
+        "dica": "cu",
+        "valor": "culo"
+      }
+    ]
+  },
+  {
     "id": 847,
     "palavra": "fritadeira de ar",
     "dicas": [
       {
         "dica": "eira/beira",
         "valor": "eira"
+      },
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      },
+      {
+        "dica": "faca/facada",
+        "valor": "rita"
+      }
+    ]
+  },
+  {
+    "id": 854,
+    "palavra": "óleo de gergelim",
+    "dicas": [
+      {
+        "dica": "marinheiro/brócolis",
+        "valor": "óleo de oliva (olívia palito)"
+      },
+      {
+        "dica": "2 hamburgueres",
+        "valor": "música do mcdonalds"
+      }
+    ]
+  },
+  {
+    "id": 861,
+    "palavra": "ornitorrinco",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 865,
+    "palavra": "segunda geração rica",
+    "dicas": [
+      {
+        "dica": "dinheiro/pobre/rico/primo",
+        "valor": "rica"
+      }
+    ]
+  },
+  {
+    "id": 877,
+    "palavra": "Acupuntura",
+    "dicas": [
+      {
+        "dica": "balão",
+        "valor": "up"
+      }
+    ]
+  },
+  {
+    "id": 882,
+    "palavra": "roupa de neoprene",
+    "dicas": [
+      {
+        "dica": "balão",
+        "valor": "up"
       }
     ]
   },
@@ -798,6 +1540,78 @@
     ]
   },
   {
+    "id": 903,
+    "palavra": "maricas",
+    "dicas": [
+      {
+        "dica": "dinheiro/pobre/rico/primo",
+        "valor": "rica"
+      }
+    ]
+  },
+  {
+    "id": 905,
+    "palavra": "Noite de Natal",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 917,
+    "palavra": "Pães fritos",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      },
+      {
+        "dica": "faca/facada",
+        "valor": "rita"
+      },
+      {
+        "dica": "religião/ritual",
+        "valor": "rito"
+      }
+    ]
+  },
+  {
+    "id": 923,
+    "palavra": "Chã com leite",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 928,
+    "palavra": "Fita dupla face",
+    "dicas": [
+      {
+        "dica": "balão",
+        "valor": "up"
+      },
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 934,
+    "palavra": "leite fresco",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
     "id": 945,
     "palavra": "Filme de suspense",
     "dicas": [
@@ -814,6 +1628,26 @@
       {
         "dica": "violência",
         "valor": "soco"
+      }
+    ]
+  },
+  {
+    "id": 971,
+    "palavra": "roupas",
+    "dicas": [
+      {
+        "dica": "balão",
+        "valor": "up"
+      }
+    ]
+  },
+  {
+    "id": 973,
+    "palavra": "Arroz de óleo",
+    "dicas": [
+      {
+        "dica": "marinheiro/brócolis",
+        "valor": "óleo de oliva (olívia palito)"
       }
     ]
   },
@@ -838,12 +1672,60 @@
     ]
   },
   {
+    "id": 987,
+    "palavra": "meteorito",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      },
+      {
+        "dica": "faca/facada",
+        "valor": "rita"
+      },
+      {
+        "dica": "religião/ritual",
+        "valor": "rito"
+      }
+    ]
+  },
+  {
+    "id": 1006,
+    "palavra": "certidão de óbito",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 1010,
+    "palavra": "óleo de limpeza",
+    "dicas": [
+      {
+        "dica": "marinheiro/brócolis",
+        "valor": "óleo de oliva (olívia palito)"
+      }
+    ]
+  },
+  {
     "id": 1017,
     "palavra": "Hibisco",
     "dicas": [
       {
         "dica": "hotel",
         "valor": "ibis"
+      }
+    ]
+  },
+  {
+    "id": 1020,
+    "palavra": "mostarda amarela",
+    "dicas": [
+      {
+        "dica": "pimenta",
+        "valor": "ard"
       }
     ]
   },
@@ -878,6 +1760,36 @@
     ]
   },
   {
+    "id": 1039,
+    "palavra": "Jardim Zoológico",
+    "dicas": [
+      {
+        "dica": "pimenta",
+        "valor": "ard"
+      }
+    ]
+  },
+  {
+    "id": 1040,
+    "palavra": "leite de maçã",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 1063,
+    "palavra": "chá preto",
+    "dicas": [
+      {
+        "dica": "cu",
+        "valor": "reto"
+      }
+    ]
+  },
+  {
     "id": 1065,
     "palavra": "Física",
     "dicas": [
@@ -908,6 +1820,26 @@
     ]
   },
   {
+    "id": 1077,
+    "palavra": "Dente de leite",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 1081,
+    "palavra": "celebridade",
+    "dicas": [
+      {
+        "dica": "queijo",
+        "valor": "brie"
+      }
+    ]
+  },
+  {
     "id": 1082,
     "palavra": "Tornozeleira",
     "dicas": [
@@ -924,6 +1856,20 @@
       {
         "dica": "transporte",
         "valor": "transporte"
+      },
+      {
+        "dica": "dinheiro/pobre/primo",
+        "valor": "rico"
+      }
+    ]
+  },
+  {
+    "id": 1107,
+    "palavra": "elétrico",
+    "dicas": [
+      {
+        "dica": "dinheiro/pobre/primo",
+        "valor": "rico"
       }
     ]
   },
@@ -938,6 +1884,16 @@
       {
         "dica": "barbie",
         "valor": "ken"
+      }
+    ]
+  },
+  {
+    "id": 1112,
+    "palavra": "Mito",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
       }
     ]
   },
@@ -958,6 +1914,16 @@
       {
         "dica": "hawaii",
         "valor": "ula"
+      }
+    ]
+  },
+  {
+    "id": 1122,
+    "palavra": "roupão de banho",
+    "dicas": [
+      {
+        "dica": "balão",
+        "valor": "up"
       }
     ]
   },
@@ -1016,6 +1982,16 @@
     ]
   },
   {
+    "id": 1178,
+    "palavra": "sarda",
+    "dicas": [
+      {
+        "dica": "pimenta",
+        "valor": "ard"
+      }
+    ]
+  },
+  {
     "id": 1185,
     "palavra": "jogo de tabuleiro",
     "dicas": [
@@ -1046,12 +2022,52 @@
     ]
   },
   {
+    "id": 1189,
+    "palavra": "cupido",
+    "dicas": [
+      {
+        "dica": "balão",
+        "valor": "up"
+      }
+    ]
+  },
+  {
+    "id": 1194,
+    "palavra": "Cholocate preto",
+    "dicas": [
+      {
+        "dica": "cu",
+        "valor": "reto"
+      }
+    ]
+  },
+  {
     "id": 1201,
     "palavra": "Inglês",
     "dicas": [
       {
         "dica": "caxumba",
         "valor": "ing"
+      }
+    ]
+  },
+  {
+    "id": 1206,
+    "palavra": "Cantalupo",
+    "dicas": [
+      {
+        "dica": "balão",
+        "valor": "up"
+      }
+    ]
+  },
+  {
+    "id": 1209,
+    "palavra": "Super homen",
+    "dicas": [
+      {
+        "dica": "balão",
+        "valor": "up"
       }
     ]
   },
@@ -1086,12 +2102,54 @@
     ]
   },
   {
+    "id": 1250,
+    "palavra": "roupa de baixo",
+    "dicas": [
+      {
+        "dica": "balão",
+        "valor": "up"
+      }
+    ]
+  },
+  {
+    "id": 1269,
+    "palavra": "território",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      },
+      {
+        "dica": "faca/facada",
+        "valor": "rita"
+      },
+      {
+        "dica": "religião/ritual",
+        "valor": "rito"
+      }
+    ]
+  },
+  {
+    "id": 1275,
+    "palavra": "Depósito",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
     "id": 1277,
     "palavra": "bonito",
     "dicas": [
       {
         "dica": "globo",
         "valor": "boninho ou boni"
+      },
+      {
+        "dica": "palhaço",
+        "valor": "it"
       }
     ]
   },
@@ -1106,12 +2164,62 @@
     ]
   },
   {
+    "id": 1293,
+    "palavra": "poluição atmosférica",
+    "dicas": [
+      {
+        "dica": "dinheiro/pobre/rico/primo",
+        "valor": "rica"
+      }
+    ]
+  },
+  {
     "id": 1318,
     "palavra": "gás lacrimogêneo",
     "dicas": [
       {
         "dica": "einstein",
         "valor": "gênio"
+      }
+    ]
+  },
+  {
+    "id": 1322,
+    "palavra": "Leopardo",
+    "dicas": [
+      {
+        "dica": "pimenta",
+        "valor": "ard"
+      }
+    ]
+  },
+  {
+    "id": 1329,
+    "palavra": "garoupa",
+    "dicas": [
+      {
+        "dica": "balão",
+        "valor": "up"
+      }
+    ]
+  },
+  {
+    "id": 1354,
+    "palavra": "Peito de ameixa",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 1359,
+    "palavra": "chã preto",
+    "dicas": [
+      {
+        "dica": "cu",
+        "valor": "reto"
       }
     ]
   },
@@ -1142,6 +2250,40 @@
       {
         "dica": "pipa",
         "valor": "linha"
+      }
+    ]
+  },
+  {
+    "id": 1384,
+    "palavra": "ketchup",
+    "dicas": [
+      {
+        "dica": "sangue",
+        "valor": "ketchup"
+      },
+      {
+        "dica": "balão",
+        "valor": "up"
+      }
+    ]
+  },
+  {
+    "id": 1385,
+    "palavra": "Sagitário",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 1392,
+    "palavra": "dardos",
+    "dicas": [
+      {
+        "dica": "pimenta",
+        "valor": "ard"
       }
     ]
   },
@@ -1180,12 +2322,42 @@
     ]
   },
   {
+    "id": 1414,
+    "palavra": "Cartão de crédito",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 1426,
+    "palavra": "Fitness",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
     "id": 1437,
     "palavra": "Paris",
     "dicas": [
       {
         "dica": "hotel",
         "valor": "hilton"
+      }
+    ]
+  },
+  {
+    "id": 1450,
+    "palavra": "gato preto",
+    "dicas": [
+      {
+        "dica": "cu",
+        "valor": "reto"
       }
     ]
   },
@@ -1328,12 +2500,32 @@
     ]
   },
   {
+    "id": 1517,
+    "palavra": "mosquito",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
     "id": 1519,
     "palavra": "Engenheiro",
     "dicas": [
       {
         "dica": "eira/beira",
         "valor": "eira"
+      }
+    ]
+  },
+  {
+    "id": 1524,
+    "palavra": "Músculo",
+    "dicas": [
+      {
+        "dica": "cu",
+        "valor": "culo"
       }
     ]
   },
@@ -1368,6 +2560,114 @@
     ]
   },
   {
+    "id": 1563,
+    "palavra": "fita adesiva",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 1577,
+    "palavra": "pupilas dilatadas",
+    "dicas": [
+      {
+        "dica": "balão",
+        "valor": "up"
+      }
+    ]
+  },
+  {
+    "id": 1578,
+    "palavra": "detergente para roupa",
+    "dicas": [
+      {
+        "dica": "balão",
+        "valor": "up"
+      }
+    ]
+  },
+  {
+    "id": 1697,
+    "palavra": "arroz frito",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      },
+      {
+        "dica": "faca/facada",
+        "valor": "rita"
+      },
+      {
+        "dica": "religião/ritual",
+        "valor": "rito"
+      }
+    ]
+  },
+  {
+    "id": 1704,
+    "palavra": "Feiticeira",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 1717,
+    "palavra": "ácido clorídrico",
+    "dicas": [
+      {
+        "dica": "dinheiro/pobre/primo",
+        "valor": "rico"
+      }
+    ]
+  },
+  {
+    "id": 1723,
+    "palavra": "Peito de frango",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 1730,
+    "palavra": "Chocolate preto",
+    "dicas": [
+      {
+        "dica": "cu",
+        "valor": "reto"
+      }
+    ]
+  },
+  {
+    "id": 1731,
+    "palavra": "Militar",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 1745,
+    "palavra": "óleo de cozinha",
+    "dicas": [
+      {
+        "dica": "marinheiro/brócolis",
+        "valor": "óleo de oliva (olívia palito)"
+      }
+    ]
+  },
+  {
     "id": 1750,
     "palavra": "Matemática",
     "dicas": [
@@ -1384,6 +2684,20 @@
       {
         "dica": "mistura",
         "valor": "brasil com egito"
+      },
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 1784,
+    "palavra": "Oculos de sol",
+    "dicas": [
+      {
+        "dica": "cu",
+        "valor": "culo"
       }
     ]
   },
@@ -1394,6 +2708,36 @@
       {
         "dica": "giovane",
         "valor": "gio"
+      }
+    ]
+  },
+  {
+    "id": 1786,
+    "palavra": "Leite de soja",
+    "dicas": [
+      {
+        "dica": "palhaço",
+        "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 1795,
+    "palavra": "Briga",
+    "dicas": [
+      {
+        "dica": "queijo",
+        "valor": "brie"
+      }
+    ]
+  },
+  {
+    "id": 1796,
+    "palavra": "mulher rica",
+    "dicas": [
+      {
+        "dica": "dinheiro/pobre/rico/primo",
+        "valor": "rica"
       }
     ]
   }
