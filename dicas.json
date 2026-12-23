@@ -266,6 +266,10 @@
       {
         "dica": "animal",
         "valor": "frango"
+      },
+      {
+        "dica": "país",
+        "valor": "frança/angola"
       }
     ]
   },
@@ -310,6 +314,10 @@
       {
         "dica": "animal",
         "valor": "frango"
+      },
+      {
+        "dica": "país",
+        "valor": "frança/angola"
       }
     ]
   },
@@ -334,6 +342,16 @@
       {
         "dica": "palhaço",
         "valor": "it"
+      }
+    ]
+  },
+  {
+    "id": 148,
+    "palavra": "tênis",
+    "dicas": [
+      {
+        "dica": "esporte",
+        "valor": "tênis"
       }
     ]
   },
@@ -457,7 +475,7 @@
     "dicas": [
       {
         "dica": "caxumba",
-        "valor": "ing"
+        "valor": "íngua"
       }
     ]
   },
@@ -1138,6 +1156,16 @@
     ]
   },
   {
+    "id": 458,
+    "palavra": "Cola",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "coala"
+      }
+    ]
+  },
+  {
     "id": 459,
     "palavra": "rinoceronte",
     "dicas": [
@@ -1428,6 +1456,16 @@
     ]
   },
   {
+    "id": 602,
+    "palavra": "Tênis",
+    "dicas": [
+      {
+        "dica": "esporte",
+        "valor": "tênis"
+      }
+    ]
+  },
+  {
     "id": 606,
     "palavra": "relogio digital",
     "dicas": [
@@ -1462,6 +1500,16 @@
     ]
   },
   {
+    "id": 626,
+    "palavra": "correndo",
+    "dicas": [
+      {
+        "dica": "esporte",
+        "valor": "corrida"
+      }
+    ]
+  },
+  {
     "id": 627,
     "palavra": "guerreiro",
     "dicas": [
@@ -1482,6 +1530,20 @@
       {
         "dica": "animal",
         "valor": "macaco"
+      }
+    ]
+  },
+  {
+    "id": 634,
+    "palavra": "Malatang",
+    "dicas": [
+      {
+        "dica": "suco",
+        "valor": "tang"
+      },
+      {
+        "dica": "matemática",
+        "valor": "tangente"
       }
     ]
   },
@@ -1608,6 +1670,10 @@
       {
         "dica": "animal",
         "valor": "frango"
+      },
+      {
+        "dica": "país",
+        "valor": "frança/angola"
       }
     ]
   },
@@ -1676,6 +1742,20 @@
     ]
   },
   {
+    "id": 711,
+    "palavra": "tangerina",
+    "dicas": [
+      {
+        "dica": "suco",
+        "valor": "tang"
+      },
+      {
+        "dica": "matemática",
+        "valor": "tangente"
+      }
+    ]
+  },
+  {
     "id": 713,
     "palavra": "Pigmento",
     "dicas": [
@@ -1706,6 +1786,14 @@
       {
         "dica": "animal",
         "valor": "tigre"
+      },
+      {
+        "dica": "cano",
+        "valor": "tigre"
+      },
+      {
+        "dica": "farinha/pó",
+        "valor": "trigo"
       }
     ]
   },
@@ -1778,6 +1866,16 @@
       {
         "dica": "queijo",
         "valor": "brie"
+      }
+    ]
+  },
+  {
+    "id": 746,
+    "palavra": "tênis de corrida",
+    "dicas": [
+      {
+        "dica": "esporte",
+        "valor": "corrida"
       }
     ]
   },
@@ -2038,6 +2136,16 @@
     ]
   },
   {
+    "id": 860,
+    "palavra": "Yahoo",
+    "dicas": [
+      {
+        "dica": "site",
+        "valor": "yahoo"
+      }
+    ]
+  },
+  {
     "id": 861,
     "palavra": "ornitorrinco",
     "dicas": [
@@ -2064,6 +2172,16 @@
       {
         "dica": "dinheiro/pobre/rico/primo",
         "valor": "rica"
+      }
+    ]
+  },
+  {
+    "id": 868,
+    "palavra": "Cenoura",
+    "dicas": [
+      {
+        "dica": "matemática",
+        "valor": "seno"
       }
     ]
   },
@@ -2114,6 +2232,16 @@
       {
         "dica": "pipa",
         "valor": "linha"
+      }
+    ]
+  },
+  {
+    "id": 889,
+    "palavra": "raquete de tênis",
+    "dicas": [
+      {
+        "dica": "esporte",
+        "valor": "tênis"
       }
     ]
   },
@@ -2174,6 +2302,16 @@
       {
         "dica": "dinheiro/pobre/rico/primo",
         "valor": "rica"
+      }
+    ]
+  },
+  {
+    "id": 904,
+    "palavra": "obsceno",
+    "dicas": [
+      {
+        "dica": "matemática",
+        "valor": "seno"
       }
     ]
   },
@@ -2356,6 +2494,16 @@
       {
         "dica": "marinheiro/brócolis",
         "valor": "óleo de oliva (olívia palito)"
+      }
+    ]
+  },
+  {
+    "id": 974,
+    "palavra": "razão",
+    "dicas": [
+      {
+        "dica": "matemática",
+        "valor": "razão"
       }
     ]
   },
@@ -3022,6 +3170,20 @@
     ]
   },
   {
+    "id": 1223,
+    "palavra": "Bife de frango",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "frango"
+      },
+      {
+        "dica": "país",
+        "valor": "frança/angola"
+      }
+    ]
+  },
+  {
     "id": 1224,
     "palavra": "libélula",
     "dicas": [
@@ -3456,6 +3618,20 @@
     ]
   },
   {
+    "id": 1428,
+    "palavra": "Retângulo",
+    "dicas": [
+      {
+        "dica": "suco",
+        "valor": "tang"
+      },
+      {
+        "dica": "matemática",
+        "valor": "geometria/tangente"
+      }
+    ]
+  },
+  {
     "id": 1431,
     "palavra": "Mosca",
     "dicas": [
@@ -3628,6 +3804,10 @@
       {
         "dica": "suco",
         "valor": "tang"
+      },
+      {
+        "dica": "matemática",
+        "valor": "tangente"
       }
     ]
   },
@@ -3704,6 +3884,16 @@
     ]
   },
   {
+    "id": 1520,
+    "palavra": "Razão",
+    "dicas": [
+      {
+        "dica": "matemática",
+        "valor": "razão"
+      }
+    ]
+  },
+  {
     "id": 1523,
     "palavra": "caracol de rio",
     "dicas": [
@@ -3724,6 +3914,16 @@
     ]
   },
   {
+    "id": 1526,
+    "palavra": "cromossoma",
+    "dicas": [
+      {
+        "dica": "matemática",
+        "valor": "soma"
+      }
+    ]
+  },
+  {
     "id": 1528,
     "palavra": "sapatos de caminhada",
     "dicas": [
@@ -3740,6 +3940,20 @@
       {
         "dica": "animal",
         "valor": "frango"
+      },
+      {
+        "dica": "país",
+        "valor": "frança/angola"
+      }
+    ]
+  },
+  {
+    "id": 1537,
+    "palavra": "Correndo",
+    "dicas": [
+      {
+        "dica": "esporte",
+        "valor": "corrida"
       }
     ]
   },
@@ -3916,6 +4130,16 @@
     ]
   },
   {
+    "id": 1709,
+    "palavra": "tênis de mesa",
+    "dicas": [
+      {
+        "dica": "esporte",
+        "valor": "tênis"
+      }
+    ]
+  },
+  {
     "id": 1717,
     "palavra": "ácido clorídrico",
     "dicas": [
@@ -3932,6 +4156,14 @@
       {
         "dica": "palhaço",
         "valor": "it"
+      },
+      {
+        "dica": "animal",
+        "valor": "frango"
+      },
+      {
+        "dica": "país",
+        "valor": "frança/angola"
       }
     ]
   },
@@ -4032,6 +4264,10 @@
       {
         "dica": "animal",
         "valor": "sapo"
+      },
+      {
+        "dica": "site",
+        "valor": "sapo.pt"
       }
     ]
   },
@@ -4150,6 +4386,40 @@
       {
         "dica": "animal",
         "valor": "pássaro"
+      }
+    ]
+  },
+  {
+    "id": 1806,
+    "palavra": "Nuggets de frango",
+    "dicas": [
+      {
+        "dica": "animal",
+        "valor": "frango"
+      },
+      {
+        "dica": "país",
+        "valor": "frança/angola"
+      }
+    ]
+  },
+  {
+    "id": 1809,
+    "palavra": "tio",
+    "dicas": [
+      {
+        "dica": "parente",
+        "valor": "tio"
+      }
+    ]
+  },
+  {
+    "id": 1813,
+    "palavra": "corrida",
+    "dicas": [
+      {
+        "dica": "esporte",
+        "valor": "corrida"
       }
     ]
   }
