@@ -1,6 +1,7 @@
 abacaxi
 ábaco
 Abade
+abelha
 abóbora
 Abraçar
 Academia
@@ -148,6 +149,7 @@ beisebol
 Beleza
 Beringela
 Berinjela
+Bermuda
 Biblioteca
 Bicicleta
 bife
@@ -316,8 +318,10 @@ CEO
 certidão de óbito
 Certificado de Comenda
 cesariana
+Céu
 Céu azul
 céu estrelado
+Céu noturno
 Chá
 Chá com leite
 Chã com leite
@@ -418,6 +422,7 @@ Corpo de bombeiros
 correios
 correndo
 Correndo
+corrida
 cortina
 coruja
 corvo
@@ -1031,6 +1036,7 @@ nuvens escuras
 obesidade
 obsceno
 O céu está desmoronando
+Óculos
 óculos de natação
 Oculos de sol
 Okonomiyaki
@@ -1410,6 +1416,7 @@ Tigre
 tijolo
 time de basquete
 tímido
+tio
 tirar sangue
 Tiro de sinuca
 tiroteio
